@@ -1,0 +1,27 @@
+PSEUDOCODE: calculateRelationShipBetween()
+
+Compares two people and determines their relationship by finding their common ancestor and calculating distances.
+
+Input: Two people
+Output: Their relationship
+
+Check if same person → return "same person"
+Find common ancestor → if none, return "not related"
+Calculate distance from each person to ancestor (aDepth, bDepth)
+Match distances to relationship type:
+    Parent/Child: one is 0, other is 1 (or 2+ for grand/great)
+    Sibling: both are 1
+    Aunt/Uncle, Niece/Nephew: one is 1, other is 2+
+    Cousins: both are 2+
+
+PSEUDOCODE: findCommonAncestor()
+
+Finds the common ancestor between two people.
+
+Input: Two people
+Output: Their common ancestor (or null if none)
+
+Get lineage (ancestor list) for person 1
+Get lineage (ancestor list) for person 2
+Compare lists and return first match
+If no match found, return null

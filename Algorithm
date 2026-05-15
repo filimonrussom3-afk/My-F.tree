@@ -1,0 +1,10 @@
+ ALGORITHM: calculateRelationShipBetween()
+
+Finds how two people are related by finding their common ancestor and calculating the distance from each person to that ancestor.
+ Input:  Two people
+ Output:  Their relationship (parent, sibling, cousin, etc.)
+
+If same person → "same person"
+Find common ancestor → if none, "not related"
+Calculate distance (aDepth, bDepth) from each person to ancestor
+Return relationship based on distances
